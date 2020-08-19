@@ -7,3 +7,5 @@
 [Natsulang数据结构](https://github.com/CJC-Apps/natsulang/wiki/DataStructure%5BzhCN%5D)
 
 [Natsulang条件语句](https://github.com/CJC-Apps/natsulang/wiki/Condition%5BzhCN%5D)
+
+[Natsulang循环](https://github.com/CJC-Apps/natsulang/wiki/Loop%5BzhCN%5D)
