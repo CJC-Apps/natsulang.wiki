@@ -10,3 +10,9 @@ random=import("random")
 random.randint(1,10)
 ```
 用这种方式，你可以调用Python中所有的库，包括用pip安装的库。
+
+## 导入内置库
+
+目前Natsulang还没有内置库，以后更新的时候会添加。
+
+对于一个内置库，你可以用`@name@`的形式导入。
