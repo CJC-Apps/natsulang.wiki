@@ -11,3 +11,5 @@
 [Natsulang循环](https://github.com/CJC-Apps/natsulang/wiki/Loop%5BzhCN%5D)
 
 [Natsulang函数](https://github.com/CJC-Apps/natsulang/wiki/Function%5BzhCN%5D)
+
+[Natsulang导入库](https://github.com/CJC-Apps/natsulang/wiki/Import%5BzhCN%5D)
