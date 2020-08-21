@@ -1,3 +1,5 @@
+![](https://github.com/CJC-Apps/natsulang/blob/master/NatsulangImage.jpg?raw=true)
+
 **简体中文**
 
 [Natsulang简介](https://github.com/CJC-Apps/natsulang/wiki)
