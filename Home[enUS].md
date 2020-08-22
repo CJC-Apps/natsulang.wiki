@@ -24,6 +24,6 @@ To see some interesting Natsulang programs, you can watch [this video](https://w
 ## How to run
 First, you need to download Python 3 and install. If you're using Windows, you need to add Python 3 to Path.
 
-For Unix-based operating systems, download the `natsulang` file and put it into Path directories like `/usr/local/bin`.
+Then, type `pip install natsulang` in the terminal, and wait for it complete.
 
-For Windows, download the `natsulang` file to your user directory, and use `python natsulang` in the terminal (if the current directory is your user directory). We are looking for how to add it on `PyPI`.
+Finally, type `natsulang` in the terminal. If no error occurs, the installation is success.
