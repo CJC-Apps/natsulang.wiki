@@ -1,3 +1,5 @@
+For English users, please go to [here](https://github.com/CJC-Apps/natsulang/wiki/Home%5BenUS%5D) to read the English version of the tutorial.
+
 # Natsulang简介
 
 ## 起源
