@@ -16,4 +16,7 @@
 
 [Natsulang导入库](https://github.com/CJC-Apps/natsulang/wiki/Import%5BzhCN%5D)
 
+**English**
+
+[About Natsulang](https://github.com/CJC-Apps/natsulang/wiki/Home%5BenUS%5D)
 [Natsulang高级操作](https://github.com/CJC-Apps/natsulang/wiki/Advanced%5BzhCN%5D)
