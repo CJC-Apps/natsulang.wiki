@@ -25,6 +25,6 @@ Python是一个不紧凑的语言，Python代码中有很多的空格、换行�
 关于一些有趣的natsulang程序，可以观看[这个视频](https://www.bilibili.com/video/BV1Q64y1c7pU)。
 
 ## 运行方法
-对于macOS或Linux，先安装Python 3，然后下载源代码中的[natsulang](https://github.com/CJC-Apps/natsulang/blob/master/natsulang)文件，放到一个Path文件夹中（如`/usr/local/bin`），在终端中输入natsulang即可运行。如果无法运行，可以先运行`sudo chmod +x [natsulang文件的路径]`然后再尝试运行natsulang。
+首先安装Python 3（如果你用的是Windows，则需要把Python 3添加到Path），然后在终端中输入`pip install natsulang`。
 
-对于Windows，暂时没有特别方便的解决方案（用`pyinstaller`编译之后的可执行文件在开始运行的时候需要等待5s左右才能正式进入运行），可以先安装Python 3（并且加入Path），然后在终端中输入`python [natsulang文件的路径]`即可运行。
+安装完毕之后，在终端中输入`natsulang`，如果没有错误，则安装成功，可以运行。
