@@ -10,3 +10,14 @@ In Natsulang, if you want to output some fixed text, you only need to write the 
 Hello, World!
 ```
 This code will output `Hello, World!`.
+
+## Coding
+You can use big parantheses to embed code in your program. The sentences in the code are splitted with semicolon(`;`) and will be executed from begin to the end. The result of the last sentence will be outputted. For example, the program below:
+```
+{1+2}
+```
+will output `3`, and the program below:
+```
+{a,b=map(int,input().split());a+b}
+```
+will let you input two numbers `a` and `b` then calculate `a+b`.
