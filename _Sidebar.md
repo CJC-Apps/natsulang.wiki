@@ -21,3 +21,5 @@
 **English**
 
 [About Natsulang](https://github.com/CJC-Apps/natsulang/wiki/Home%5BenUS%5D)
+
+[Natsulang Basic Operations](https://github.com/CJC-Apps/natsulang/wiki/Operations%5BenUS%5D)
