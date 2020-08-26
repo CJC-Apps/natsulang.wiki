@@ -29,3 +29,19 @@ If you don't want this code block to make any output, you can add a semicolon(`;
 {a=1;b=2;}{a+b}
 ```
 This will output `3`. The first code block will not make any output.
+
+## Brackets
+In other programming languages, we use brackets to make something to calculate first, like `(1+2)*3`'s result is 9. In Natsulang, there are more functions in a bracket. You can even write multiple sentences in a bracket, and the result of the bracket will be the result of the last sentence. For example, the following program:
+```
+{(a,b=map(int,input().split());a+b)/2}
+```
+can calculate the average number of `a` and `b`.
+
+## Calculating
+Natsulang supports all operations in Python 3, like adding, subtracting, multiplying, dividing and so on.
+
+The following program will calculate `b` power of `a`:
+```
+{a,b=map(int,input().split());a**b}
+```
+input `3 5`, output `243`.
