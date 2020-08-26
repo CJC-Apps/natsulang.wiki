@@ -45,3 +45,16 @@ The following program will calculate `b` power of `a`:
 {a,b=map(int,input().split());a**b}
 ```
 input `3 5`, output `243`.
+
+## Program tag and comments
+The tag and comments will be surrounded by `#`. The first sentence surrounded by `#` in a program block will be this program's tag, and the other will be the comment.
+
+Both tag and comment are useless when the program is being executed, but if there's something wrong in the program, a tag will be useful to let you find where the wrong is.
+
+The following program:
+```
+{#Calculate 1+2#;1+2}
+```
+will output `3`.
+
+**Warning: Don't write tags or comments at the end of a block!**
