@@ -1,7 +1,7 @@
 # Natsulang江浦
 这是`1.0.0.b7`版本中的新功能，只需要一条语句，就可以从一块的中间跳到后方另一块的开头。有了这个功能之后，你就可以用Natsulang做文字冒险游戏了。
 
-![Jiangpu](http://kin.moe/jiangpu.jpg)
+![jiang pu](http://kin.moe/jiang_pu.jpg)
 
 上图为《马里奥制造》的吉祥物——彩崎优，由于她在跳的时候会不断发出动人的“江浦”声，从而得名“江浦”。
 
