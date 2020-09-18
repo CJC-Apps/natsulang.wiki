@@ -42,5 +42,3 @@ Someone may think that Natsulang doesn't need a `str`, but when you're making a 
 ```
 初生平安，满月平安，百天平安{s="";for(i:range(1,121))(s+="，"+str(i)+"岁平安");s}。
 ```
-
-Now natsulang doesn't support f-string, it will be added later.
