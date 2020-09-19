@@ -18,3 +18,17 @@ The following is the Natsulang version of the program:
 The output of this code will be `Ahh ♂ That's good!`
 
 Now we will explain how this program works.
+
+## Condition
+This is the content in the first pair of brackets after `if`. Being a pair of brackets, it has all the property which brackets have in Natsulang, such as writing multiple sentences in it and return the value of the last sentence. For example, the following program will judge which is larger between `a` and `b`:
+```
+{if(a,b=map(int,input().split());a<b)("a is less than b")(if(a>b)("a is greater than b")("a is equal to b"))}
+```
+
+This program can run properly. If the result of the first bracket is true, then the second bracket will be executed, else the third bracket will be executed. If you don't want to do anything if the condition is not true, you needn't write the last bracket.
+
+**Note: Don't type the second and the third bracket as braces!**
+
+The result of the condition needn't be a bool value. A non-zero number, non-empty string, non-empty array and so on, the result of them are all true.
+
+**The `and`, `or` and `not` in Python are all changed to `&&`, `||` and `!` in Natsulang like C++.**
