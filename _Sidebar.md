@@ -27,3 +27,5 @@
 [Natsulang Basic Operations](https://github.com/CJC-Apps/natsulang/wiki/Operations%5BenUS%5D)
 
 [Natsulang Data Structures](https://github.com/CJC-Apps/natsulang/wiki/DataStructure%5BenUS%5D)
+
+[Natsulang Conditions](https://github.com/CJC-Apps/natsulang/wiki/Condition%5BenUS%5D)
