@@ -13,6 +13,6 @@ random.randint(1,10)
 
 ## 导入内置库
 
-目前Natsulang还没有内置库，以后更新的时候会添加。
+目前Natsulang有两个内置库：`math`和`cmath`，分别对应python中的`math`和`cmath`库，作用分别是处理实数域下的数学函数和复数域下的数学函数。
 
 对于一个内置库，你可以用`@name@`的形式导入。
