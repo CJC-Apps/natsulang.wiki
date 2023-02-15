@@ -29,3 +29,5 @@
 [Natsulang Data Structures](https://github.com/CJC-Apps/natsulang/wiki/DataStructure%5BenUS%5D)
 
 [Natsulang Conditions](https://github.com/CJC-Apps/natsulang/wiki/Condition%5BenUS%5D)
+
+[Natsulang Loops](https://github.com/CJC-Apps/natsulang/wiki/Loop%5BenUS%5D)
