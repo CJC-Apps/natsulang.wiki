@@ -33,3 +33,5 @@
 [Natsulang Loops](https://github.com/CJC-Apps/natsulang/wiki/Loop%5BenUS%5D)
 
 [Natsulang Functions](https://github.com/CJC-Apps/natsulang/wiki/Function%5BenUS%5D)
+
+[Natsulang Import Libraries](https://github.com/CJC-Apps/natsulang/wiki/Import%5BenUS%5D)
